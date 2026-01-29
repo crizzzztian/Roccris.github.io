@@ -1,0 +1,102 @@
+body {
+    margin: 0;font-family: Arial, sans-serif;background-color: #f6f76b;}
+.header {
+    background-color: #fdd835;padding: 10px 20px;}
+.barra {
+    display: flex;align-items: center;justify-content: space-between;}
+.logo {
+    width: 100%;max-width: 90px;height: auto;background-color: white;border-radius: 50%;padding: 5px;}
+.menu {
+    list-style: none;display: flex;gap: 15px;margin: 0;padding: 0;}
+.menu li a {
+    background-color: #c62828;color: white;text-decoration: none;font-weight: bold;padding: 10px 14px;border-radius: 4px;transition: 0.3s;}
+    .menu li a:hover {
+    background-color: white;color: #c62828;}
+.contenido {
+    padding: 20px;background-color: white;margin: 20px;border-radius: 6px;}
+@media (min-width: 768px) {
+    .logo {
+        max-width: 120px;
+    }
+    .menu li a {
+        padding: 12px 18px;font-size: 16px;
+    }
+}
+@media (max-width: 767px) {
+    .barra {
+        flex-direction: column;gap: 10px;}
+.menu {
+        flex-wrap: wrap;justify-content: center;}
+}
+.submenu {
+    list-style: none;padding: 0;display: none;background-color: rgb(255, 255, 255);}
+.submenu a {
+    color: #c62828;padding-left: 30px;font-weight: normal;border-bottom: 1px solid #fdd835;}
+.submenu a:hover {
+    background-color: #fdd835;color: black;}
+.menu li:hover .submenu {
+    display: block;}
+.contenido {
+    padding: 20px;}
+.menu-toggle {
+    display: none;background-color: #c62828;color: white;padding: 15px;text-align: center;font-weight: bold;cursor: pointer;}
+#menu-btn {
+    display: none;
+}
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+    .menu {
+        display: none;
+    }
+    #menu-btn:checked + .menu-toggle + nav .menu {
+        display: block;
+    }
+    .menu li:hover .submenu {
+        display: none;
+    }
+    .menu li:active .submenu {
+        display: block;
+    }
+}
+@media (min-width: 769px) {
+    .menu {
+        display: flex;justify-content: center;
+    }
+    .menu li {
+        border-bottom: none;
+    }
+    .submenu {
+        position: absolute;top: 100%;left: 0;min-width: 200px;
+    }
+}
+.abajodelaimagen {
+    text-align: justify;font-family: Arial, sans-serif;font-size: 20px;
+}
+.tabla-productos {
+    width: 100%;border-collapse: collapse;margin-top: 20px;background-color: white;
+}
+.tabla-productos th {
+    background-color: #c62828; color: white; padding: 12px;text-align: left;}
+.tabla-productos td {
+    border: 1px solid #ddd;padding: 10px;vertical-align: top;
+}
+.tabla-productos tr:nth-child(even) {
+    background-color: #fff9c4; 
+}
+.presentacion {
+    padding: 20px;
+}
+.texto-presentacion {
+    text-align: justify;font-size: 16px;line-height: 1.6;margin-bottom: 25px;}
+.imagen-presentacion {
+    display: block;margin: 0 auto;width: 350px;max-width: 100%;border-radius: 10px;}
+.contacto-contenido { margin-top: 30px;}
+.info-contacto { background-color: #fff9c4;padding: 20px;border-radius: 10px;margin-bottom: 25px;}
+.info-contacto h2 {color: #c62828;margin-bottom: 10px;}
+.info-contacto ul {list-style: none;padding: 0;}
+.info-contacto li {margin-bottom: 8px;font-size: 16px;}
+.menu a.activo {background-color: #fdd835;color: #c62828;padding: 6px 10px;border-radius: 5px;}
+.mapa {margin-top: 20px;width: 100%;height: 350px;}
+.mapa iframe {width: 100%;height: 100%;border: 0;border-radius: 10px;}
